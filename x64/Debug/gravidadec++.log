@@ -1,0 +1,32 @@
+﻿  Gravity.cpp
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244: '=': conversão de 'T' para 'T', possível perda de dados
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:         with
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:         [
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:             T=int
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:         ]
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:         and
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:         [
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:             T=float
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(35,32): warning C4244:         ]
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244: '=': conversão de 'T' para 'T', possível perda de dados
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:         with
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:         [
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:             T=int
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:         ]
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:         and
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:         [
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:             T=float
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(36,32): warning C4244:         ]
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(83,54): warning C4244: '=': conversão de 'int' para 'T', possível perda de dados
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(83,54): warning C4244:         with
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(83,54): warning C4244:         [
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(83,54): warning C4244:             T=float
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(83,54): warning C4244:         ]
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(84,54): warning C4244: '=': conversão de 'int' para 'T', possível perda de dados
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(84,54): warning C4244:         with
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(84,54): warning C4244:         [
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(84,54): warning C4244:             T=float
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(84,54): warning C4244:         ]
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(119,36): warning C4244: '=': conversão de 'double' para 'float', possível perda de dados
+C:\Users\ezequ\source\repos\gravidadec++\gravidadec++\Gravity.cpp(120,57): warning C4244: '=': conversão de 'double' para 'float', possível perda de dados
+  gravidadec++.vcxproj -> C:\Users\ezequ\source\repos\gravidadec++\x64\Debug\gravidadec++.exe
